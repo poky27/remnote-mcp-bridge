@@ -1,0 +1,21 @@
+{
+  "id": "remnote-mcp-bridge",
+  "name": "RemNote MCP Bridge",
+  "author": "Proyecto Fenix",
+  "description": "Connects RemNote to Claude Code via MCP",
+  "manifestVersion": 1,
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "repoUrl": "",
+  "enableOnMobile": false,
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "ReadCreateModifyDelete"
+    }
+  ]
+}

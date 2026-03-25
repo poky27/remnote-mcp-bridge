@@ -1,0 +1,21 @@
+{
+  "name": "remnote-mcp-plugin",
+  "version": "1.0.0",
+  "description": "RemNote MCP Bridge Plugin - Connects RemNote to Claude Code via MCP",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "remnote-plugin dev",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": ["remnote", "mcp", "claude", "automation"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@remnote/plugin-sdk": "^0.0.46"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

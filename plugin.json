@@ -1,0 +1,29 @@
+{
+  "id": "remnote-mcp-bridge",
+  "name": "RemNote MCP Bridge",
+  "version": "1.0.0",
+  "description": "Connects RemNote to Claude Code via Model Context Protocol",
+  "author": "Proyecto Fénix",
+  "requiredPluginApiVersion": "^1.8.0",
+  "permissions": [
+    "create",
+    "read",
+    "update",
+    "delete",
+    "search"
+  ],
+  "settings": [
+    {
+      "id": "serverUrl",
+      "label": "MCP Server URL",
+      "type": "string",
+      "default": "ws://localhost:3002"
+    },
+    {
+      "id": "autoConnect",
+      "label": "Auto-connect on startup",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}
